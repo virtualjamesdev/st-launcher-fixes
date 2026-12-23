@@ -1,0 +1,137 @@
+; New for the ST 2026-12-23
+;
+; Games people are making for the ST now, and give away. Each one is got from
+; its author's own page. A newer copy of this list is fetched from the web.
+
+[Unison]
+by: Haplo
+year: 2026
+kind: Puzzle
+needs: ST
+cost: Pay what you like
+page: https://h4plo.itch.io/unison
+about: A quiet little puzzle game: what you do to one half happens to the other. From the author of Tenebra and Shift, for many 8-bit and 16-bit machines.
+
+[Miracle Boy in Dragon Land]
+by: SamSoft, music by Dma-Sc
+year: 2026
+kind: Action adventure
+needs: ST or STE, 1 MB (2 MB for the sampled sounds)
+cost: Free
+page: https://samsoft.itch.io/miracle-boy-in-dragon-land
+about: A big action adventure in the Wonder Boy style: 19 levels and five bosses, in 68000 assembler. It was sold in a box first; the author now gives the download away.
+
+[Cavey Taxi]
+by: Jonathan Thomas
+year: 2026
+kind: Action
+needs: STE, 1 MB, Atari's own TOS
+cost: Free
+page: https://retroracing.itch.io/cavey-taxi
+about: Fly a taxi through a cave on thrust and nerves, picking up passengers and setting them down in one piece. An early version, still being made.
+
+[NEON (demo)]
+by: Supergregg
+year: 2026
+kind: Shooter
+needs: STE, 1 MB
+cost: Pay what you like
+page: https://super-gregg.itch.io/neon
+about: A shooter that flies you into the screen. The full game isn't out yet; this is its demo.
+
+[Yoomp]
+by: Dekadence
+year: 2025
+kind: Action
+needs: ST
+cost: Pay what you like
+page: https://dekadencedemo.itch.io/yoomp
+about: Bounce a ball down a twisting tunnel in time with the music. The Atari 8-bit favourite, with all its levels and a new Rush mode.
+
+[FASTER]
+by: Jonathan Thomas
+year: 2024
+kind: Racing
+needs: STE, 1 MB
+cost: Free
+page: https://retroracing.itch.io/faster-atari-ste
+about: A racing game that uses what the STE added to the ST. It won the ST and STE games competition at Silly Venture 2024.
+
+[Tenebra 2]
+by: Haplo
+year: 2024
+kind: Puzzle
+needs: ST
+cost: Pay what you like
+page: https://h4plo.itch.io/tenebra-2
+about: You're afraid of the dark and have to reach the way out, so take the light with you. 35 levels, with plain or fancy graphics.
+
+[Shift]
+by: Haplo, after Antony Lavelle's original
+year: 2024
+kind: Platform puzzle
+needs: ST
+cost: Pay what you like
+page: https://h4plo.itch.io/shift
+about: Black and white, and you can swap them: flip the screen over and the floor is the space you walk through. 45 levels and a secret one.
+
+[Bombwatch]
+by: Rainbow Bytes
+year: 2023
+kind: Puzzle
+needs: ST or STE
+cost: Free
+page: https://rainbow-bytes.itch.io/bombwatch
+about: Minesweeper, freshly thought out, for the ST and modern machines alike.
+
+[Randominer]
+by: anarcholab
+year: 2022
+kind: Puzzle
+needs: ST, STE or Falcon
+cost: Pay what you like
+page: https://anarcholab.itch.io/randominer
+about: Mine clearing in space. The space bar hides it behind a pretend desktop, for when the boss walks by.
+
+[RandoMaZer]
+by: anarcholab
+year: 2020
+kind: Puzzle
+needs: ST, STE or Falcon
+cost: Pay what you like
+page: https://anarcholab.itch.io/randomazer
+about: Roll your marbles round the obstacles to the target. 60 levels.
+
+[FROGS]
+by: anarcholab
+year: 2018
+kind: Party game
+needs: ST with 1 MB; better on an STE
+cost: See its page
+page: https://anarcholab.itch.io/frogs
+about: Spring at the pond, and every frog for itself. For up to four players, or six in Megaparty mode.
+
+[Laserball 2015]
+by: Thomas Ilg
+year: 2015
+kind: Puzzle
+needs: ST, 1 MB
+cost: Pay what you like
+page: https://anarcholab.itch.io/laserball
+about: Over 70 levels of brain bending and an editor for your own. First written in 1991, finished properly in 2015.
+
+[Tenebra]
+by: Haplo
+kind: Puzzle
+needs: ST
+cost: Pay what you like
+page: https://h4plo.itch.io/tenebra
+about: The first one: find the way out without letting go of the light. With plain or fancy graphics.
+
+[Cosmos Chronicles]
+by: Dr Floyd
+kind: Role playing
+needs: ST, STE, TT or Falcon, 1 MB
+cost: Pay what you like
+page: https://gamopat-studio.itch.io/cosmos-chronicles-international-edition-atari-st-windows
+about: A role playing game where every trip is different, set far in the future. In English; there's a French one too.
